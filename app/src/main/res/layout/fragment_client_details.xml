@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:layoutDirection="rtl">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Name -->
+        <TextView
+            android:id="@+id/text_name"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="اسم العميل"
+            android:textSize="40sp"
+            android:textStyle="bold"
+            android:paddingVertical="4dp" />
+
+        <!-- Phone -->
+        <TextView
+            android:id="@+id/text_phone"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="رقم الهاتف"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:paddingVertical="4dp"
+            android:textColor="#0047A6"/>
+
+        <Button
+            android:id="@+id/btn_open_location"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="عرض الموقع على الخريطة"
+            android:layout_marginVertical="8dp" />
+
+        <!-- Status -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="الحالة"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:paddingVertical="4dp" />
+
+        <TextView
+            android:id="@+id/text_is_active"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="--"
+            android:textSize="18sp"
+            android:paddingVertical="4dp" />
+
+        <!-- Register Date -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="تاريخ التسجيل"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:paddingVertical="4dp" />
+
+        <TextView
+            android:id="@+id/text_register_date"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="--"
+            android:textSize="18sp"
+            android:paddingVertical="4dp" />
+
+        <!-- Buy Count -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="عدد المرات التي اشترى فيها"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:paddingVertical="4dp" />
+
+        <TextView
+            android:id="@+id/text_buy_count"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="--"
+            android:textSize="18sp"
+            android:paddingVertical="4dp" />
+
+        <!-- Total Money -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="إجمالي المبلغ"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:paddingVertical="4dp" />
+
+        <TextView
+            android:id="@+id/text_total_money"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="--"
+            android:textSize="18sp"
+            android:paddingVertical="4dp" />
+
+        <!-- Total Profit -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="إجمالي الربح"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:paddingVertical="4dp" />
+
+        <TextView
+            android:id="@+id/text_total_profit"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="--"
+            android:textSize="18sp"
+            android:paddingVertical="4dp" />
+
+        <!-- Client Debt -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="مديونية العميل"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:paddingVertical="4dp" />
+
+        <TextView
+            android:id="@+id/text_client_debt"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="--"
+            android:textSize="18sp"
+            android:paddingVertical="4dp" />
+
+        <!-- Notes -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="ملاحظات"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:paddingVertical="4dp" />
+
+        <TextView
+            android:id="@+id/text_notes"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="--"
+            android:textSize="18sp"
+            android:paddingVertical="4dp" />
+
+    </LinearLayout>
+</ScrollView>

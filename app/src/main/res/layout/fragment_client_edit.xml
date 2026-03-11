@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:layoutDirection="rtl">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- اسم العميل -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="اسم العميل"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:layout_marginTop="8dp"/>
+
+        <EditText
+            android:id="@+id/edit_client_name"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="اكتب اسم العميل هنا" />
+
+        <!-- رقم الهاتف -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="رقم الهاتف"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:layout_marginTop="12dp"/>
+
+        <EditText
+            android:id="@+id/edit_client_phone"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="اكتب رقم الهاتف هنا"
+            android:inputType="phone"
+            android:textAlignment="textEnd" />
+
+        <!-- اختيار الموقع -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="موقع العميل"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:layout_marginTop="12dp"/>
+
+        <Button
+            android:id="@+id/btn_edit_location"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="اختيار موقع جديد" />
+
+        <!-- العميل نشط -->
+        <CheckBox
+            android:id="@+id/check_active"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="العميل نشط"
+            android:layout_marginTop="12dp"/>
+
+        <!-- مديونية العميل -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="مديونية العميل"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:layout_marginTop="12dp"/>
+
+        <EditText
+            android:id="@+id/edit_client_debt"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="اكتب المديونية هنا"
+            android:inputType="number" />
+
+        <!-- ملاحظات العميل -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="ملاحظات"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:layout_marginTop="12dp"/>
+
+        <EditText
+            android:id="@+id/edit_client_note"
+            android:layout_width="match_parent"
+            android:layout_height="120dp"
+            android:hint="اكتب ملاحظات عن العميل هنا"
+            android:gravity="top"
+            android:inputType="textMultiLine"/>
+
+        <!-- زر حفظ -->
+        <Button
+            android:id="@+id/btn_save_edit"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="حفظ التعديلات"
+            android:layout_marginTop="20dp" />
+
+    </LinearLayout>
+
+</ScrollView>

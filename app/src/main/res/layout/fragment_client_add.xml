@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:layoutDirection="rtl">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Client Name -->
+        <EditText
+            android:id="@+id/add_client_name"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="اسم العميل"
+            android:padding="10dp" />
+
+        <!-- Client Phone -->
+        <EditText
+            android:id="@+id/add_client_phone"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="رقم الهاتف"
+            android:inputType="phone"
+            android:padding="10dp"
+            android:layout_marginTop="8dp" />
+
+        <!-- Notes -->
+        <EditText
+            android:id="@+id/add_client_notes"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="ملاحظات"
+            android:inputType="textMultiLine"
+            android:minLines="3"
+            android:gravity="top|end"
+            android:padding="10dp"
+            android:layout_marginTop="8dp" />
+
+        <!-- Active Status -->
+        <CheckBox
+            android:id="@+id/add_client_active"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="العميل نشط"
+            android:layout_marginTop="8dp" />
+
+        <!-- Location Button -->
+        <Button
+            android:id="@+id/add_client_location_btn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="اختر الموقع من الخريطة"
+            android:layout_marginTop="8dp" />
+
+        <!-- Registration Date -->
+        <EditText
+            android:id="@+id/add_client_register_date"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="تاريخ التسجيل (مثال: 20-11-2025)"
+            android:inputType="date"
+            android:layout_marginTop="12dp"
+            android:padding="10dp" />
+
+        <!-- Times Purchased -->
+        <EditText
+            android:id="@+id/add_client_times_purchased"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="عدد المرات التي اشترى فيها"
+            android:inputType="number"
+            android:layout_marginTop="8dp"
+            android:padding="10dp" />
+
+        <!-- Total Money Spent -->
+        <EditText
+            android:id="@+id/add_client_total_spent"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="إجمالي المبلغ المصروف"
+            android:inputType="numberDecimal"
+            android:layout_marginTop="8dp"
+            android:padding="10dp" />
+
+        <!-- Total Profit -->
+        <EditText
+            android:id="@+id/add_client_total_profit"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="إجمالي الأرباح"
+            android:inputType="numberDecimal"
+            android:layout_marginTop="8dp"
+            android:padding="10dp" />
+
+        <!-- Debt -->
+        <EditText
+            android:id="@+id/add_client_debt"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="المبلغ المستحق"
+            android:inputType="numberDecimal"
+            android:layout_marginTop="8dp"
+            android:padding="10dp" />
+
+        <!-- Save Button -->
+        <Button
+            android:id="@+id/add_client_save_btn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="إضافة العميل"
+            android:layout_marginTop="16dp" />
+
+    </LinearLayout>
+</ScrollView>
